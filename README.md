@@ -6,7 +6,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1A1B27,50:24283B,100:7AA2F7&height=190&section=header&text=Ahmed%20Montaser&fontSize=42&fontColor=C0CAF5&fontAlignY=38&desc=GenAI%20Engineer%20%7C%20Python%20Backend%20Developer&descSize=16&descAlignY=60&descColor=BB9AF7" width="100%" />
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=3000&pause=900&color=7AA2F7&center=true&vCenter=true&width=650&lines=Building+LLM-powered+applications;Exploring+RAG+and+AI+Engineering;Developing+reliable+Python+backends;Turning+AI+ideas+into+working+software" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=3000&pause=900&color=7AA2F7&center=true&vCenter=true&width=650&lines=Building+LLM-powered+applications;Engineering+reliable+Python+backends;Exploring+RAG+and+AI+systems;Turning+ideas+into+working+software" alt="Typing SVG" />
 </a>
 
 <p>
@@ -49,6 +49,7 @@ Currently, I'm focused on strengthening my AI engineering skills and building pr
 <p>
   <img src="https://img.shields.io/badge/Python-1A1B27?style=flat-square&logo=python&logoColor=7AA2F7" />
   <img src="https://img.shields.io/badge/LangChain-1A1B27?style=flat-square&logo=langchain&logoColor=9ECE6A" />
+  <img src="https://img.shields.io/badge/Ollama-1A1B27?style=flat-square&logo=ollama&logoColor=C0CAF5" />
   <img src="https://img.shields.io/badge/Scikit--learn-1A1B27?style=flat-square&logo=scikitlearn&logoColor=E0AF68" />
   <img src="https://img.shields.io/badge/PyTorch-1A1B27?style=flat-square&logo=pytorch&logoColor=F7768E" />
   <img src="https://img.shields.io/badge/OpenCV-1A1B27?style=flat-square&logo=opencv&logoColor=7DCFFF" />
@@ -71,7 +72,8 @@ Currently, I'm focused on strengthening my AI engineering skills and building pr
   <img src="https://img.shields.io/badge/Git-1A1B27?style=flat-square&logo=git&logoColor=F7768E" />
   <img src="https://img.shields.io/badge/GitHub-1A1B27?style=flat-square&logo=github&logoColor=C0CAF5" />
   <img src="https://img.shields.io/badge/Linux-1A1B27?style=flat-square&logo=linux&logoColor=E0AF68" />
-  <img src="https://img.shields.io/badge/REST_APIs-1A1B27?style=flat-square&logo=fastapi&logoColor=9ECE6A" />
+  <img src="https://img.shields.io/badge/React-1A1B27?style=flat-square&logo=react&logoColor=7DCFFF" />
+  <img src="https://img.shields.io/badge/TypeScript-1A1B27?style=flat-square&logo=typescript&logoColor=7AA2F7" />
 </p>
 
 ---
@@ -112,15 +114,11 @@ Currently, I'm focused on strengthening my AI engineering skills and building pr
 
 ---
 
-## `$ github-analytics`
+## `$ github-activity`
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=ahmedmontaser123&show_icons=true&theme=tokyonight&hide_border=true&bg_color=1A1B27&title_color=7AA2F7&icon_color=BB9AF7&text_color=C0CAF5" />
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ahmedmontaser123&layout=compact&theme=tokyonight&hide_border=true&bg_color=1A1B27&title_color=7AA2F7&text_color=C0CAF5" />
-
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=ahmedmontaser123&bg_color=1A1B27&color=C0CAF5&line=7AA2F7&point=BB9AF7&area=true&hide_border=true" />
+<img src="https://raw.githubusercontent.com/ahmedmontaser123/ahmedmontaser123/output/github-contribution-grid-snake.svg" alt="GitHub contribution snake animation" width="100%" />
 
 </div>
 
